@@ -11,7 +11,7 @@
   <rect x="184.6" y="65" width="75.6" height="12" fill="#bdbdbd"/>
   <rect x="260.2" y="65" width="60.1" height="12" fill="#8a8a8a"/>
   <rect x="320.3" y="65" width="42.4" height="12" fill="#5e5e5e"/>
-  <rect x="362.7" y="65" width="26.8" height="12" fill="#d9d9d9"/>
+  <rect x="362.6" y="65" width="26.8" height="12" fill="#d9d9d9"/>
   <rect x="389.5" y="65" width="3.5" height="12" fill="#3c3c3c"/>
   <rect x="44.7" y="65" width="2" height="12" fill="#090909" opacity=".55"/>
   <rect x="65.3" y="65" width="2" height="12" fill="#090909" opacity=".55"/>
@@ -31,7 +31,7 @@
   <rect x="354.7" y="65" width="2" height="12" fill="#090909" opacity=".55"/>
   <rect x="375.3" y="65" width="2" height="12" fill="#090909" opacity=".55"/>
   <rect x="26" y="106" width="12" height="12" fill="#ffffff"/>
-  <text x="46" y="118" fill="#cfcfcf" font-size="16">C <tspan fill="#8f8f8f">43.1%</tspan></text>
+  <text x="46" y="118" fill="#cfcfcf" font-size="16">C <tspan fill="#8f8f8f">43.0%</tspan></text>
   <rect x="212" y="106" width="12" height="12" fill="#bdbdbd"/>
   <text x="232" y="118" fill="#cfcfcf" font-size="16">TypeScript <tspan fill="#8f8f8f">20.7%</tspan></text>
   <rect x="26" y="140" width="12" height="12" fill="#8a8a8a"/>
